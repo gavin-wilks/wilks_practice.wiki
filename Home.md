@@ -1,1 +1,1 @@
-Repository for C++ practice programs for AT-TPC data analysis. 
+Repository for C++ practice programs regarding AT-TPC data analysis. 
